@@ -1,0 +1,238 @@
+,id,sex,sul,weight,date.collect,loc,notes,date.trial,time.in,time.check,time.out,arena.id,treatment,remain.pm,remain.am,move.pm,move.am,notes.trial,remain,rep
+1,1,m,107,144.7,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 16-Oct
+2,2,m,105,152.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 16-Oct
+3,3,m,107,150,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 16-Oct
+4,4,m,106,146.3,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 16-Oct
+5,5,m,109,144.7,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 16-Oct
+6,6,m,109,170.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,escaped twice while putting in others,0,c4 16-Oct
+7,7,m,105,169.9,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c3,control,0,0,F,F,NA,0,c3 16-Oct
+8,8,m,105,153.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c1,control,0,0,F,F,NA,0,c1 16-Oct
+9,9,m,110,165.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c2,control,0,0,NA,NA,NA,0,c2 16-Oct
+10,10,m,108,175.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c2,control,0,0,NA,P,NA,0,c2 16-Oct
+11,11,m,108,151.1,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 16-Oct
+12,12,m,106,151.4,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 16-Oct
+13,13,m,120,193.1,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 16-Oct
+14,14,f,108,155.1,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 16-Oct
+15,15,m,105,165.4,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 16-Oct
+16,16,m,107,157,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 16-Oct
+17,17,m,105,126.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 16-Oct
+18,18,m,100,130.6,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c3,control,0,0,F,F,NA,0,c3 16-Oct
+19,19,m,118,254.3,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 16-Oct
+20,20,m,113,187.3,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 16-Oct
+21,21,m,118,182.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 16-Oct
+22,22,m,112,174,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 16-Oct
+23,23,m,102,103.2,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p4,partial,1,0,NA,NA,NA,0,p4 16-Oct
+24,24,m,114,182.9,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 16-Oct
+25,25,f,113,187.7,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 16-Oct
+26,26,m,109,192.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c1,control,0,0,NA,NA,NA,0,c1 16-Oct
+27,27,f,120,271.7,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c3,control,0,0,NA,NA,NA,0,c3 16-Oct
+28,28,f,109,166.8,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c2,control,0,1,NA,NA,NA,0,c2 16-Oct
+29,29,f,110,150.5,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 16-Oct
+30,30,m,108,147.3,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 16-Oct
+31,31,f,104,148.7,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 16-Oct
+32,32,m,106,125.5,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 16-Oct
+33,33,f,90,98,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 16-Oct
+34,34,m,103,152.3,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 16-Oct
+35,35,f,103,146.8,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 16-Oct
+36,36,f,101,114,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c3,control,0,0,NA,NA,NA,0,c3 16-Oct
+37,37,f,93,96.5,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 16-Oct
+38,38,m,102,119.9,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 16-Oct
+39,39,m,100,147.5,15-Oct,Middle Point,missing hind foot,16-Oct,19:00:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 16-Oct
+40,40,m,101,100.1,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 16-Oct
+41,41,f,95,101.6,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c1,control,0,0,NA,NA,NA,0,c1 16-Oct
+42,42,f,102,139.1,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 16-Oct
+43,43,f,98,105.7,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,p4,partial,1,0,NA,NA,NA,0,p4 16-Oct
+44,44,f,93,99.3,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c2,control,0,0,P,P,NA,0,c2 16-Oct
+45,45,f,103,138.4,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 16-Oct
+46,46,m,93,105.3,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 16-Oct
+47,47,f,93,80.8,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c2,control,0,0,F,F,NA,0,c2 16-Oct
+48,48,f,112,228.1,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 16-Oct
+49,49,m,98,120.4,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c1,control,0,0,P,P,NA,0,c1 16-Oct
+50,50,m,108,325.3,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 16-Oct
+51,51,f,92,85.7,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 16-Oct
+52,52,f,106,164.8,15-Oct,Middle Point,NA,16-Oct,19:00:00,21:30:00,7:00:00,c1,control,0,0,F,F,NA,0,c1 16-Oct
+53,53,m,101,142.7,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 16-Oct
+54,54,m,111,186.1,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c3,control,0,0,NA,NA,NA,0,c3 16-Oct
+55,55,f,108,189.5,15-Oct,Leaning Tree,possible male,16-Oct,19:00:00,21:30:00,7:00:00,c4,control,0,0,NA,F,NA,0,c4 16-Oct
+56,56,m,107,152,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 16-Oct
+57,57,m,107,142.7,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 16-Oct
+58,58,m,104,141.6,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 16-Oct
+59,59,m,104,136.9,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 16-Oct
+60,60,m,102,162.3,15-Oct,Leaning Tree,NA,16-Oct,19:00:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 16-Oct
+61,61,m,104,137.1,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c3,control,0,0,NA,NA,NA,0,c3 17-Oct
+62,62,m,111,155.4,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 17-Oct
+63,63,f,98,94,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p2,partial,0,0,NA,NA,NA,0,p2 17-Oct
+64,64,m,103,136.8,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 17-Oct
+65,64,m,103,136.8,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p2,partial,0,0,NA,NA,NA,0,p2 17-Oct
+66,66,f,113,221.2,16-Oct,Leaning Tree,possible male,17-Oct,18:30:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 17-Oct
+67,67,m,112,192.6,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 17-Oct
+68,68,m,96,96.4,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 17-Oct
+69,69,m,107,123.9,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 17-Oct
+70,70,m,122,242.7,16-Oct,Leaning Tree,possible female,17-Oct,18:30:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 17-Oct
+71,71,m,116,208.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 17-Oct
+72,72,m,99,111.7,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c2,control,0,0,NA,F,NA,0,c2 17-Oct
+73,73,m,97,118.2,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c3,control,0,0,NA,F,NA,0,c3 17-Oct
+74,74,m,104,117.4,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 17-Oct
+75,75,m,105,146.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 17-Oct
+76,76,f,95,77.7,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 17-Oct
+77,77,m,104,153.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c1,control,0,0,NA,F,NA,0,c1 17-Oct
+78,78,m,95,103.6,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 17-Oct
+79,79,m,110,143.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 17-Oct
+80,80,m,100,128.3,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p2,partial,1,0,NA,F,NA,0,p2 17-Oct
+81,81,m,104,167.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 17-Oct
+82,82,m,102,109.4,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c1,control,0,0,NA,NA,NA,0,c1 17-Oct
+83,83,m,108,153,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c2,control,0,0,P,P,NA,0,c2 17-Oct
+84,84,m,108,172.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 17-Oct
+85,85,m,107,164.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c2,control,0,0,NA,NA,NA,0,c2 17-Oct
+86,86,m,109,127.4,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c1,control,0,0,NA,NA,NA,0,c1 17-Oct
+87,87,m,112,152.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 17-Oct
+88,88,m,100,125.7,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c3,control,0,0,NA,P,NA,0,c3 17-Oct
+89,89,m,98,101.2,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c3,control,0,0,NA,NA,NA,0,c3 17-Oct
+90,90,m,107,149.8,16-Oct,Middle Point,NA,17-Oct,18:30:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 17-Oct
+91,91,f,98,117.8,16-Oct,Middle Point,NA,17-Oct,18:30:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 17-Oct
+92,92,m,100,125.3,16-Oct,Middle Point,NA,17-Oct,18:30:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 17-Oct
+93,93,f,92,101.2,16-Oct,Middle Point,NA,17-Oct,18:30:00,21:30:00,7:00:00,c3,control,0,0,NA,NA,NA,0,c3 17-Oct
+94,94,m,110,155,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c2,control,0,0,P,NA,NA,0,c2 17-Oct
+95,95,m,106,169,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 17-Oct
+96,96,m,106,141.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 17-Oct
+97,97,m,111,184.1,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 17-Oct
+98,98,m,108,148.2,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f4,full,1,1,NA,NA,NA,1,f4 17-Oct
+99,99,m,106,137.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 17-Oct
+100,100,m,117,185.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c2,control,0,0,NA,NA,NA,0,c2 17-Oct
+101,101,m,101,122.8,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c1,control,0,0,NA,F,NA,0,c1 17-Oct
+102,102,m,107,163,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 17-Oct
+103,103,m,102,130.6,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 17-Oct
+104,104,m,110,159.2,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 17-Oct
+105,105,m,112,171.8,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 17-Oct
+106,106,m,113,191.8,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 17-Oct
+107,107,f,110,166.7,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c1,control,0,0,NA,P,NA,0,c1 17-Oct
+108,108,f,111,154.6,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 17-Oct
+109,109,m,127,231.9,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f3,full,1,1,NA,NA,NA,1,f3 17-Oct
+110,110,m,105,131.8,16-Oct,Leaning Tree,missing hand,17-Oct,18:30:00,21:30:00,7:00:00,p1,partial,1,0,NA,NA,NA,0,p1 17-Oct
+111,111,m,110,159.1,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p3,partial,1,1,NA,NA,NA,1,p3 17-Oct
+112,112,m,99,119.8,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c4,control,0,0,NA,P,NA,0,c4 17-Oct
+113,113,m,114,207,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p1,partial,1,1,NA,NA,NA,1,p1 17-Oct
+114,114,m,105,144.1,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 17-Oct
+115,115,m,109,156.9,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p2,partial,1,1,NA,NA,NA,1,p2 17-Oct
+116,116,m,104,143.9,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,f2,full,1,1,NA,NA,NA,1,f2 17-Oct
+117,117,m,104,143,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,c4,control,0,0,NA,NA,NA,0,c4 17-Oct
+118,118,m,94,103.3,16-Oct,Leaning Tree,possible female,17-Oct,18:30:00,21:30:00,7:00:00,f1,full,1,1,NA,NA,NA,1,f1 17-Oct
+119,119,m,104,133.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p4,partial,1,0,NA,NA,NA,0,p4 17-Oct
+120,120,f,89,58.5,16-Oct,Leaning Tree,NA,17-Oct,18:30:00,21:30:00,7:00:00,p4,partial,1,1,NA,NA,NA,1,p4 17-Oct
+121,121,f,108,136.5,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 18-Oct
+122,122,m,113,205.8,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c2,control,0,0,NA,F,NA,0,c2 18-Oct
+123,123,m,101,102.5,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 18-Oct
+124,124,m,105,143.9,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c4,control,0,0,NA,NA,NA,0,c4 18-Oct
+125,125,m,101,205.9,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p1,partial,1,0,NA,NA,escaped pen,0,p1 18-Oct
+126,126,m,116,151.8,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p4,partial,1,1,NA,NA,between plastic and wire at night,1,p4 18-Oct
+127,127,m,102,133.4,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 18-Oct
+128,128,m,106,151.7,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c3,control,0,0,NA,F,NA,0,c3 18-Oct
+129,129,m,97,112,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 18-Oct
+130,130,m,99,97.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p4,partial,0,0,NA,NA,NA,0,p4 18-Oct
+131,131,m,102,124.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 18-Oct
+132,132,m,104,144.8,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 18-Oct
+133,133,m,103,101.6,17-Oct,Leaning Tree,missing hind foot,18-Oct,18:30:00,22:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 18-Oct
+134,134,f,120,172.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p2,partial,1,1,NA,NA,NA,1,p2 18-Oct
+135,135,m,107,130,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 18-Oct
+136,136,m,108,148.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c2,control,0,0,NA,P,NA,0,c2 18-Oct
+137,137,m,111,169.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 18-Oct
+138,138,f,113,230.7,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 18-Oct
+139,139,m,97,135.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p2,partial,1,1,NA,NA,NA,1,p2 18-Oct
+140,140,m,110,155.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 18-Oct
+141,141,m,94,96.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p2,partial,0,0,NA,NA,NA,0,p2 18-Oct
+142,142,f,114,170.5,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c4,control,0,0,NA,NA,NA,0,c4 18-Oct
+143,143,m,100,112,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c1,control,0,0,NA,F,NA,0,c1 18-Oct
+144,144,f,105,116.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 18-Oct
+145,145,f,97,95,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 18-Oct
+146,146,m,103,124.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p2,partial,1,1,NA,NA,NA,1,p2 18-Oct
+147,147,m,101,123.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 18-Oct
+148,148,f,122,256.7,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 18-Oct
+149,149,m,96,106.3,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 18-Oct
+150,151,m,107,159.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c3,control,0,0,P,NA,NA,0,c3 18-Oct
+151,152,m,104,177.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p2,partial,1,1,NA,NA,NA,1,p2 18-Oct
+152,153,m,105,158.3,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c3,control,0,0,NA,P,NA,0,c3 18-Oct
+153,154,m,103,147.1,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c2,control,0,0,NA,NA,NA,0,c2 18-Oct
+154,155,m,108,144.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c3,control,0,0,P,P,NA,0,c3 18-Oct
+155,156,f,108,143.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 18-Oct
+156,157,m,104,143.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 18-Oct
+157,158,m,108,143.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p4,partial,1,1,NA,NA,between plastic and wire at night,1,p4 18-Oct
+158,159,m,118,220.9,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p4,partial,1,1,NA,NA,NA,1,p4 18-Oct
+159,160,m,105,130.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c3,control,0,0,NA,NA,NA,0,c3 18-Oct
+160,161,m,106,133.3,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 18-Oct
+161,162,m,119,166.9,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 18-Oct
+162,163,m,105,129.7,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 18-Oct
+163,164,f,116,197.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 18-Oct
+164,165,m,103,135.4,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c1,control,0,0,NA,NA,NA,0,c1 18-Oct
+165,166,m,103,136.4,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 18-Oct
+166,167,m,100,131.8,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c4,control,0,0,F,F,NA,0,c4 18-Oct
+167,168,m,119,185.7,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 18-Oct
+168,169,m,104,133.3,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 18-Oct
+169,170,m,100,104.2,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 18-Oct
+170,171,f,106,84.8,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 18-Oct
+171,172,m,108,116.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c2,control,0,0,NA,NA,NA,0,c2 18-Oct
+172,173,m,105,136.9,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c4,control,0,1,NA,NA,NA,0,c4 18-Oct
+173,174,f,100,116.5,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c1,control,0,0,NA,NA,NA,0,c1 18-Oct
+174,175,m,105,101.4,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c4,control,1,1,NA,NA,NA,1,c4 18-Oct
+175,176,m,109,144.2,17-Oct,Leaning Tree,missing hind foot,18-Oct,18:30:00,22:30:00,7:30:00,c2,control,0,0,NA,P,NA,0,c2 18-Oct
+176,177,m,102,120.4,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,p4,partial,1,1,NA,NA,NA,1,p4 18-Oct
+177,178,m,106,143.5,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 18-Oct
+178,179,m,109,180,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,c1,control,0,0,NA,P,NA,0,c1 18-Oct
+179,180,m,111,180.6,17-Oct,Leaning Tree,NA,18-Oct,18:30:00,22:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 18-Oct
+180,181,m,104,137.7,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c3,control,0,0,NA,P,NA,0,c3 19-Oct
+181,182,f,118,198.9,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c3,control,0,0,NA,NA,NA,0,c3 19-Oct
+182,183,f,89,75.6,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 19-Oct
+183,184,m,109,179.4,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p2,partial,1,0,NA,NA,NA,0,p2 19-Oct
+184,185,f,112,201.7,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c3,control,0,0,NA,NA,NA,0,c3 19-Oct
+185,186,m,109,160.9,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c2,control,0,0,P,NA,NA,0,c2 19-Oct
+186,187,f,96,91.5,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p2,partial,1,0,NA,NA,NA,0,p2 19-Oct
+187,188,f,99,115.2,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 19-Oct
+188,189,m,89,92.7,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 19-Oct
+189,190,m,96,98.4,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 19-Oct
+190,191,m,99,110.9,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 19-Oct
+191,192,f,91,75.8,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 19-Oct
+192,193,m,97,104.1,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 19-Oct
+193,194,m,97,110.7,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c1,control,0,0,NA,NA,escape pen,0,c1 19-Oct
+194,195,f,105,129.3,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p4,partial,1,0,NA,NA,NA,0,p4 19-Oct
+195,196,m,103,120.9,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p4,partial,0,0,NA,NA,NA,0,p4 19-Oct
+196,197,m,84,74.5,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 19-Oct
+197,198,f,99,88.2,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c1,control,0,0,NA,NA,NA,0,c1 19-Oct
+198,199,f,92,62.2,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 19-Oct
+199,200,f,89,76.3,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p4,partial,1,0,NA,NA,NA,0,p4 19-Oct
+200,201,f,79,51.3,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c1,control,0,0,F,F,NA,0,c1 19-Oct
+201,202,f,87,68.4,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p4,partial,0,0,NA,NA,NA,0,p4 19-Oct
+202,203,m,101,122.7,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 19-Oct
+203,204,m,114,149.2,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,c2,control,0,0,NA,P,NA,0,c2 19-Oct
+204,205,f,114,153.1,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p2,partial,1,0,NA,F,NA,0,p2 19-Oct
+205,206,m,102,131.3,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p1,partial,1,0,NA,NA,NA,0,p1 19-Oct
+206,207,m,94,113.8,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 19-Oct
+207,208,f,100,118.1,18-Oct,Leaning Tree/Middle Point,NA,19-Oct,18:20:00,21:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 19-Oct
+208,209,f,108,205.5,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p2,partial,1,1,NA,NA,NA,1,p2 19-Oct
+209,210,f,102,115,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c4,control,0,0,NA,NA,NA,0,c4 19-Oct
+210,211,f,84,80.5,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c4,control,0,0,F,F,NA,0,c4 19-Oct
+211,212,f,98,124,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 19-Oct
+212,213,f,88,68,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c3,control,0,0,NA,NA,NA,0,c3 19-Oct
+213,214,f,98,130.1,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 19-Oct
+214,215,m,99,118.3,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 19-Oct
+215,216,f,97,106.3,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c4,control,0,0,NA,NA,NA,0,c4 19-Oct
+216,217,f,97,115.7,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c3,control,0,0,NA,P,NA,0,c3 19-Oct
+217,218,m,101,116.2,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f2,full,1,1,NA,NA,NA,1,f2 19-Oct
+218,219,f,98,120.4,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p2,partial,1,1,NA,NA,NA,1,p2 19-Oct
+219,220,f,99,127,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p4,partial,1,0,NA,NA,NA,0,p4 19-Oct
+220,221,f,105,157.3,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 19-Oct
+221,222,f,89,98.2,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c2,control,0,0,NA,F,NA,0,c2 19-Oct
+222,223,f,92,75.5,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c1,control,0,0,NA,NA,NA,0,c1 19-Oct
+223,224,f,82,55.1,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c2,control,0,0,NA,F,NA,0,c2 19-Oct
+224,225,f,108,165.6,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 19-Oct
+225,226,m,97,110.6,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 19-Oct
+226,227,f,105,150,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 19-Oct
+227,228,f,100,112.1,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 19-Oct
+228,229,f,110,134.4,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 19-Oct
+229,230,f,101,112,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f3,full,1,1,NA,NA,NA,1,f3 19-Oct
+230,231,f,104,155.6,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p3,partial,1,1,NA,NA,NA,1,p3 19-Oct
+231,232,f,98,117.5,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c4,control,0,0,NA,NA,NA,0,c4 19-Oct
+232,233,f,96,110.2,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c2,control,0,0,NA,NA,NA,0,c2 19-Oct
+233,235,f,87,74.1,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 19-Oct
+234,236,f,96,98,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f1,full,1,1,NA,NA,NA,1,f1 19-Oct
+235,238,m,92,72.6,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,p1,partial,1,1,NA,NA,NA,1,p1 19-Oct
+236,239,f,97,98.1,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,c1,control,0,0,NA,NA,escape pen,0,c1 19-Oct
+237,240,f,91,83.6,18-Oct,Corroboree,NA,19-Oct,18:20:00,21:30:00,7:30:00,f4,full,1,1,NA,NA,NA,1,f4 19-Oct
